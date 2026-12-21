@@ -1,0 +1,17 @@
+# jsonl-stats
+
+> Tiny, dependency-free Python CLI and library that profiles JSON Lines streams for record count, key frequency, and per-key JSON value type histograms.
+
+## Entry Points
+
+- [README.md](README.md): Usage examples, plain-text and JSON output modes, stdin/file piping, and ecosystem links.
+- [SKILL.md](SKILL.md): Agent skill guide, 0-100 analog data-quality confidence calibration (70% default usable floor), and verification commands.
+- [jsonl_stats.py](jsonl_stats.py): Pure-stdlib streaming JSONL parser, analyzer (`analyze_records`), formatter (`format_text`), and CLI (`main`).
+- [sample.jsonl](sample.jsonl): Example 4-record JSON Lines fixture.
+- [test_jsonl_stats.py](test_jsonl_stats.py): Automated unit tests covering text output, JSON output, stdin/file I/O, and malformed input diagnostics.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Standards and data-profiling prior art references.
+
+## Related Open-Source & Free Hosted Resources
+
+- [20 Zero-Signup Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based 0-100 analog confidence, Computer-Use Set-of-Mark replay, and JCS verification studios.
+- [Teleion Labs Free Remote Org Brain](https://app.teleionlabs.com/start): Free OAuth 2.1 Vector + Graph MCP Org Brain for multi-agent workflows.

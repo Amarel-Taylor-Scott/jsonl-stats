@@ -4,9 +4,9 @@ A tiny, dependency-free CLI that reports basic statistics over a [JSON Lines](ht
 
 ## What it reports
 
-- **record_count** — number of JSON objects in the file.
-- **key_frequency** — how many records contain each key.
-- **type_histograms** — per-key histogram of JSON value types (`str`, `int`, `float`, `bool`, `null`, `list`, `dict`).
+- **record_count** - number of JSON objects in the file.
+- **key_frequency** - how many records contain each key.
+- **type_histograms** - per-key histogram of JSON value types (`str`, `int`, `float`, `bool`, `null`, `list`, `dict`).
 
 ## Requirements
 
@@ -60,4 +60,11 @@ python3 -m unittest test_jsonl_stats.py
 
 ## License
 
-MIT
+MIT License - see [LICENSE](LICENSE) for details.
+
+## Related Free Teleion Labs Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Pure-stdlib MIT Analog `0-100` Epistemic Org Brain generator (`70%` default usable confidence floor) with `44` CLI subcommands, `15` STDIO/HTTP `/mcp/v1` tools, and Zero-API Computer-Use onboarding.
+- [Teleion Labs 0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Free continuous `0-100` epistemic confidence and contention evaluator.
+- [SKILL.md](SKILL.md) | [llms.txt](llms.txt) | [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md)
+
