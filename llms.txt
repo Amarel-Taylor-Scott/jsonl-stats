@@ -11,7 +11,7 @@
 - [test_jsonl_stats.py](test_jsonl_stats.py): Automated unit tests covering text output, JSON output, stdin/file I/O, and malformed input diagnostics.
 - [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Standards and data-profiling prior art references.
 
-## Related Open-Source & Free Hosted Resources
+## Related Open-Source Resources
 
 - [20 Zero-Signup Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based 0-100 analog confidence, Computer-Use Set-of-Mark replay, and JCS verification studios.
-- [Teleion Labs Free Remote Org Brain](https://app.teleionlabs.com/start): Free OAuth 2.1 Vector + Graph MCP Org Brain for multi-agent workflows.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

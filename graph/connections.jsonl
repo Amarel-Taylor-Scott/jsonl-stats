@@ -1,0 +1,7 @@
+{"from": "github:Amarel-Taylor-Scott/jsonl-stats", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/jsonl-stats/README.md#related-teleion-labs-ecosystem", "to": "github:Amarel-Taylor-Scott/jsonl-stats", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/jsonl-stats/README.md#what-it-reports", "to": "github:Amarel-Taylor-Scott/jsonl-stats", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/jsonl-stats/SKILL.md", "to": "github:Amarel-Taylor-Scott/jsonl-stats", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/jsonl-stats/jsonl_stats.py", "to": "github:Amarel-Taylor-Scott/jsonl-stats", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/jsonl-stats/sample.jsonl", "to": "github:Amarel-Taylor-Scott/jsonl-stats", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/jsonl-stats/test_jsonl_stats.py", "to": "github:Amarel-Taylor-Scott/jsonl-stats", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
